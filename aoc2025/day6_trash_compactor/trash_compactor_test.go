@@ -1,9 +1,9 @@
-package aoc2025_test
+package day6_trash_compactor_test
 
 import (
 	"testing"
 
-	"nguyenvanhuong.vn/adventofcode/aoc2025"
+	"nguyenvanhuong.vn/adventofcode/aoc2025/day6_trash_compactor"
 )
 
 func TestTrashCompactor(t *testing.T) {
@@ -16,7 +16,7 @@ func TestTrashCompactor(t *testing.T) {
 		}
 
 		const want = 4277556
-		if got := aoc2025.TrashCompactor(worksheet); got != want {
+		if got := day6_trash_compactor.TrashCompactor(worksheet); got != want {
 			t.Errorf("expected %d, got %d", want, got)
 		}
 	})
@@ -29,7 +29,7 @@ func TestTrashCompactor(t *testing.T) {
 		}
 
 		const want = 15
-		if got := aoc2025.TrashCompactor(worksheet); got != want {
+		if got := day6_trash_compactor.TrashCompactor(worksheet); got != want {
 			t.Errorf("expected %d, got %d", want, got)
 		}
 	})
@@ -43,7 +43,7 @@ func TestTrashCompactor(t *testing.T) {
 		}
 
 		const want = 144
-		if got := aoc2025.TrashCompactor(worksheet); got != want {
+		if got := day6_trash_compactor.TrashCompactor(worksheet); got != want {
 			t.Errorf("expected %d, got %d", want, got)
 		}
 	})
@@ -56,7 +56,7 @@ func TestTrashCompactor(t *testing.T) {
 		}
 
 		const want = 9
-		if got := aoc2025.TrashCompactor(worksheet); got != want {
+		if got := day6_trash_compactor.TrashCompactor(worksheet); got != want {
 			t.Errorf("expected %d, got %d", want, got)
 		}
 	})
@@ -69,7 +69,7 @@ func TestTrashCompactor(t *testing.T) {
 		}
 
 		const want = 111
-		if got := aoc2025.TrashCompactor(worksheet); got != want {
+		if got := day6_trash_compactor.TrashCompactor(worksheet); got != want {
 			t.Errorf("expected %d, got %d", want, got)
 		}
 	})
@@ -85,7 +85,7 @@ func TestTrashCompactor2(t *testing.T) {
 		}
 
 		const want = 3263827
-		if got := aoc2025.TrashCompactor2(worksheet); got != want {
+		if got := day6_trash_compactor.TrashCompactor2(worksheet); got != want {
 			t.Errorf("expected %d, got %d", want, got)
 		}
 	})
@@ -98,7 +98,7 @@ func TestTrashCompactor2(t *testing.T) {
 		}
 
 		const want = 37 // 24 + 13
-		if got := aoc2025.TrashCompactor2(worksheet); got != want {
+		if got := day6_trash_compactor.TrashCompactor2(worksheet); got != want {
 			t.Errorf("expected %d, got %d", want, got)
 		}
 	})
@@ -111,7 +111,7 @@ func TestTrashCompactor2(t *testing.T) {
 		}
 
 		const want = 312 // 24 * 13
-		if got := aoc2025.TrashCompactor2(worksheet); got != want {
+		if got := day6_trash_compactor.TrashCompactor2(worksheet); got != want {
 			t.Errorf("expected %d, got %d", want, got)
 		}
 	})
@@ -124,7 +124,7 @@ func TestTrashCompactor2(t *testing.T) {
 		}
 
 		const want = 15 // 3 + 12
-		if got := aoc2025.TrashCompactor2(worksheet); got != want {
+		if got := day6_trash_compactor.TrashCompactor2(worksheet); got != want {
 			t.Errorf("expected %d, got %d", want, got)
 		}
 	})
@@ -137,7 +137,7 @@ func TestTrashCompactor2(t *testing.T) {
 		}
 
 		const want = 349 // (24 + 13) + (24 * 13)
-		if got := aoc2025.TrashCompactor2(worksheet); got != want {
+		if got := day6_trash_compactor.TrashCompactor2(worksheet); got != want {
 			t.Errorf("expected %d, got %d", want, got)
 		}
 	})

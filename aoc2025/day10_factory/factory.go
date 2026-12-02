@@ -1,4 +1,4 @@
-package aoc2025
+package day10_factory
 
 import (
 	"strconv"

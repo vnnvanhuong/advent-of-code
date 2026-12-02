@@ -18,7 +18,7 @@
 !README.md
 !LICENSE
 !AGENTS.md
-!docs/*.md
+!aoc2025/docs/*.md
 
 # !Makefile
 

@@ -1,4 +1,4 @@
-package aoc2025
+package day12_christmas_tree_farm
 
 import (
 	"fmt"

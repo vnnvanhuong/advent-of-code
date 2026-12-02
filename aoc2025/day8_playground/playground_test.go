@@ -1,9 +1,9 @@
-package aoc2025_test
+package day8_playground_test
 
 import (
 	"testing"
 
-	"nguyenvanhuong.vn/adventofcode/aoc2025"
+	"nguyenvanhuong.vn/adventofcode/aoc2025/day8_playground"
 )
 
 func TestPlayground(t *testing.T) {
@@ -32,7 +32,7 @@ func TestPlayground(t *testing.T) {
 		}
 
 		const want = 40
-		if got := aoc2025.Playground(boxes, 10); got != want {
+		if got := day8_playground.Playground(boxes, 10); got != want {
 			t.Errorf("expected %d, got %d", want, got)
 		}
 	})
@@ -46,7 +46,7 @@ func TestPlayground(t *testing.T) {
 		// 1 connection merges both into a circuit of size 2.
 		// Only 1 circuit exists; top-3 sizes are 2, 1, 1 → product = 2.
 		const want = 2
-		if got := aoc2025.Playground(boxes, 1); got != want {
+		if got := day8_playground.Playground(boxes, 1); got != want {
 			t.Errorf("expected %d, got %d", want, got)
 		}
 	})
@@ -65,7 +65,7 @@ func TestPlayground(t *testing.T) {
 		// 2 connections: both merge → single circuit of size 3.
 		// Top-3 sizes: 3, 1, 1 → product = 3.
 		const want = 3
-		if got := aoc2025.Playground(boxes, 2); got != want {
+		if got := day8_playground.Playground(boxes, 2); got != want {
 			t.Errorf("expected %d, got %d", want, got)
 		}
 	})
@@ -86,7 +86,7 @@ func TestPlayground(t *testing.T) {
 		// Top-3 sizes: 3, 1, 1 → product = 3.
 		// The 3rd connection was redundant but still counted.
 		const want = 3
-		if got := aoc2025.Playground(boxes, 3); got != want {
+		if got := day8_playground.Playground(boxes, 3); got != want {
 			t.Errorf("expected %d, got %d", want, got)
 		}
 	})
@@ -101,7 +101,7 @@ func TestPlayground(t *testing.T) {
 		// No connections made. Each box is its own circuit of size 1.
 		// Top-3 sizes: 1, 1, 1 → product = 1.
 		const want = 1
-		if got := aoc2025.Playground(boxes, 0); got != want {
+		if got := day8_playground.Playground(boxes, 0); got != want {
 			t.Errorf("expected %d, got %d", want, got)
 		}
 	})
@@ -115,7 +115,7 @@ func TestPlayground(t *testing.T) {
 		// No connections. Two circuits of size 1.
 		// Top-3 sizes: 1, 1, 1 (pad with 1s) → product = 1.
 		const want = 1
-		if got := aoc2025.Playground(boxes, 0); got != want {
+		if got := day8_playground.Playground(boxes, 0); got != want {
 			t.Errorf("expected %d, got %d", want, got)
 		}
 	})
@@ -149,7 +149,7 @@ func TestPlayground2(t *testing.T) {
 		// Last merge connects 216,146,977 and 117,168,530.
 		// Answer: 216 * 117 = 25272.
 		const want = 25272
-		if got := aoc2025.Playground2(boxes); got != want {
+		if got := day8_playground.Playground2(boxes); got != want {
 			t.Errorf("expected %d, got %d", want, got)
 		}
 	})
@@ -163,7 +163,7 @@ func TestPlayground2(t *testing.T) {
 		// Only one pair; merging it forms a single circuit immediately.
 		// Answer: 3 * 7 = 21.
 		const want = 21
-		if got := aoc2025.Playground2(boxes); got != want {
+		if got := day8_playground.Playground2(boxes); got != want {
 			t.Errorf("expected %d, got %d", want, got)
 		}
 	})
@@ -180,7 +180,7 @@ func TestPlayground2(t *testing.T) {
 		//   (5,0,0)-(10,0,0) = 25  → merge → 1 component  ← last merge
 		// Answer: 5 * 10 = 50.
 		const want = 50
-		if got := aoc2025.Playground2(boxes); got != want {
+		if got := day8_playground.Playground2(boxes); got != want {
 			t.Errorf("expected %d, got %d", want, got)
 		}
 	})
@@ -200,7 +200,7 @@ func TestPlayground2(t *testing.T) {
 		//   (3,0,0)-(100,0,0) = 9409 → merge {0,1,2,3}  → 1 component ← last merge
 		// Answer: 3 * 100 = 300.
 		const want = 300
-		if got := aoc2025.Playground2(boxes); got != want {
+		if got := day8_playground.Playground2(boxes); got != want {
 			t.Errorf("expected %d, got %d", want, got)
 		}
 	})
@@ -213,7 +213,7 @@ func TestPlayground2(t *testing.T) {
 		// Already one circuit; no merging needed. No pair exists.
 		// Return 0 as there is no connecting pair.
 		const want = 0
-		if got := aoc2025.Playground2(boxes); got != want {
+		if got := day8_playground.Playground2(boxes); got != want {
 			t.Errorf("expected %d, got %d", want, got)
 		}
 	})

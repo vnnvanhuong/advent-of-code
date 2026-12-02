@@ -1,10 +1,10 @@
-package aoc2025_test
+package day11_reactor_test
 
 import (
 	"strings"
 	"testing"
 
-	"nguyenvanhuong.vn/adventofcode/aoc2025"
+	"nguyenvanhuong.vn/adventofcode/aoc2025/day11_reactor"
 )
 
 func TestReactorExample(t *testing.T) {
@@ -18,7 +18,7 @@ fff: out
 ggg: out
 hhh: ccc fff iii
 iii: out`
-	got := aoc2025.ReactorFromLines(strings.Split(example, "\n"))
+	got := day11_reactor.ReactorFromLines(strings.Split(example, "\n"))
 	const want int64 = 5
 	if got != want {
 		t.Errorf("ReactorFromLines(example) = %d, want %d", got, want)
@@ -28,14 +28,14 @@ iii: out`
 func TestReactorNoPath(t *testing.T) {
 	const noOut = `you: aaa
 aaa: bbb`
-	if n := aoc2025.ReactorFromLines(strings.Split(noOut, "\n")); n != 0 {
+	if n := day11_reactor.ReactorFromLines(strings.Split(noOut, "\n")); n != 0 {
 		t.Errorf("want 0 paths when out unreachable, got %d", n)
 	}
 }
 
 func TestReactorDirect(t *testing.T) {
 	const input = `you: out`
-	if n := aoc2025.ReactorFromLines(strings.Split(input, "\n")); n != 1 {
+	if n := day11_reactor.ReactorFromLines(strings.Split(input, "\n")); n != 1 {
 		t.Errorf("want 1, got %d", n)
 	}
 }
@@ -54,7 +54,7 @@ dac: fff
 fff: ggg hhh
 ggg: out
 hhh: out`
-	got := aoc2025.Reactor2FromLines(strings.Split(example, "\n"))
+	got := day11_reactor.Reactor2FromLines(strings.Split(example, "\n"))
 	const want int64 = 2
 	if got != want {
 		t.Errorf("Reactor2FromLines(example) = %d, want %d", got, want)

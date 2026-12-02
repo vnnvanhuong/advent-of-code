@@ -1,8 +1,10 @@
-package aoc2025
+package day2_gift_shop
 
 import (
 	"strconv"
 	"strings"
+
+	"nguyenvanhuong.vn/adventofcode/aoc2025"
 )
 
 type GiftRange struct {
@@ -83,7 +85,7 @@ func parseInt(s string) int {
 // custom parsing logic, but reading the file is delegated to ReadLines so that
 // this routine is now just a thin wrapper.
 func GiftShopInput(filename string) []GiftRange {
-	lines := ReadLines(filename)
+	lines := aoc2025.ReadLines(filename)
 	// the puzzle guarantees only one line of input containing comma-separated
 	// ranges, but be defensive: join any extra lines anyway.
 	all := strings.Join(lines, ",")

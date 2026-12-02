@@ -1,4 +1,4 @@
-package aoc2025
+package day9_movie_theater
 
 import (
 	"strconv"

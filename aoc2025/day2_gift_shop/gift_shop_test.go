@@ -1,17 +1,17 @@
-package aoc2025_test
+package day2_gift_shop_test
 
 import (
 	"strconv"
 	"testing"
 
-	"nguyenvanhuong.vn/adventofcode/aoc2025"
+	"nguyenvanhuong.vn/adventofcode/aoc2025/day2_gift_shop"
 )
 
 // tests for part one behavior
 func TestGiftShop1(t *testing.T) {
 	t.Run("small range", func(t *testing.T) {
-		ranges := []aoc2025.GiftRange{{Start: 11, End: 22}}
-		actual := aoc2025.GiftShop1(ranges)
+		ranges := []day2_gift_shop.GiftRange{{Start: 11, End: 22}}
+		actual := day2_gift_shop.GiftShop1(ranges)
 		expected := 33
 		if actual != expected {
 			t.Errorf("Expected %d got %d", expected, actual)
@@ -19,15 +19,15 @@ func TestGiftShop1(t *testing.T) {
 	})
 
 	t.Run("111 is not invalid (three repeats)", func(t *testing.T) {
-		ranges := []aoc2025.GiftRange{{Start: 111, End: 111}}
-		actual := aoc2025.GiftShop1(ranges)
+		ranges := []day2_gift_shop.GiftRange{{Start: 111, End: 111}}
+		actual := day2_gift_shop.GiftShop1(ranges)
 		if actual != 0 {
 			t.Errorf("expected 0 for 111, got %d", actual)
 		}
 	})
 
 	t.Run("full example from description", func(t *testing.T) {
-		ranges := []aoc2025.GiftRange{
+		ranges := []day2_gift_shop.GiftRange{
 			{Start: 11, End: 22},
 			{Start: 95, End: 115},
 			{Start: 998, End: 1012},
@@ -41,7 +41,7 @@ func TestGiftShop1(t *testing.T) {
 			{Start: 2121212118, End: 2121212124},
 		}
 		expected := 1227775554
-		actual := aoc2025.GiftShop1(ranges)
+		actual := day2_gift_shop.GiftShop1(ranges)
 		if actual != expected {
 			t.Errorf("Expected %d, Got %d", expected, actual)
 		}
@@ -51,8 +51,8 @@ func TestGiftShop1(t *testing.T) {
 // tests for part two behavior
 func TestGiftShop2(t *testing.T) {
 	t.Run("test case 1", func(t *testing.T) {
-		ranges := []aoc2025.GiftRange{{Start: 11, End: 22}}
-		actual := aoc2025.GiftShop2(ranges)
+		ranges := []day2_gift_shop.GiftRange{{Start: 11, End: 22}}
+		actual := day2_gift_shop.GiftShop2(ranges)
 		expected := 33
 		if actual != expected {
 			t.Errorf("Expected: %d, Got: %d", expected, actual)
@@ -60,8 +60,8 @@ func TestGiftShop2(t *testing.T) {
 	})
 
 	t.Run("test case 2", func(t *testing.T) {
-		ranges := []aoc2025.GiftRange{{Start: 998, End: 1012}}
-		actual := aoc2025.GiftShop2(ranges)
+		ranges := []day2_gift_shop.GiftRange{{Start: 998, End: 1012}}
+		actual := day2_gift_shop.GiftShop2(ranges)
 		expected := 999 + 1010
 		if actual != expected {
 			t.Errorf("Expected: %d, Got: %d", expected, actual)
@@ -69,7 +69,7 @@ func TestGiftShop2(t *testing.T) {
 	})
 
 	t.Run("full example", func(t *testing.T) {
-		ranges := []aoc2025.GiftRange{
+		ranges := []day2_gift_shop.GiftRange{
 			{Start: 11, End: 22},
 			{Start: 95, End: 115},
 			{Start: 998, End: 1012},
@@ -83,7 +83,7 @@ func TestGiftShop2(t *testing.T) {
 			{Start: 2121212118, End: 2121212124},
 		}
 		expected := 4174379265
-		actual := aoc2025.GiftShop2(ranges)
+		actual := day2_gift_shop.GiftShop2(ranges)
 		if actual != expected {
 			t.Errorf("Expected: %d, Got: %d", expected, actual)
 		}
@@ -105,8 +105,8 @@ func TestGiftShop2(t *testing.T) {
 		for _, tt := range tests {
 			name := strconv.Itoa(tt.id)
 			t.Run(name, func(t *testing.T) {
-				ranges := []aoc2025.GiftRange{{Start: tt.id, End: tt.id}}
-				actual := aoc2025.GiftShop2(ranges)
+				ranges := []day2_gift_shop.GiftRange{{Start: tt.id, End: tt.id}}
+				actual := day2_gift_shop.GiftShop2(ranges)
 				expected := 0
 				if tt.invalid {
 					expected = tt.id

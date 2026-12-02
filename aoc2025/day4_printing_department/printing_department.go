@@ -1,4 +1,4 @@
-package aoc2025
+package day4_printing_department
 
 // PrintingDepartment returns the number of paper rolls ('@') in the grid that
 // have fewer than four neighbouring rolls among the eight surrounding cells.

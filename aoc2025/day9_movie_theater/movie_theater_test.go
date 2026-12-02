@@ -1,9 +1,9 @@
-package aoc2025_test
+package day9_movie_theater_test
 
 import (
 	"testing"
 
-	"nguyenvanhuong.vn/adventofcode/aoc2025"
+	"nguyenvanhuong.vn/adventofcode/aoc2025/day9_movie_theater"
 )
 
 func TestMovieTheater(t *testing.T) {
@@ -20,7 +20,7 @@ func TestMovieTheater(t *testing.T) {
 		}
 
 		const want = 50
-		if got := aoc2025.MovieTheater(input); got != want {
+		if got := day9_movie_theater.MovieTheater(input); got != want {
 			t.Errorf("expected %d, got %d", want, got)
 		}
 	})
@@ -33,7 +33,7 @@ func TestMovieTheater(t *testing.T) {
 
 		// Width = |1-5| + 1 = 5, Height = |1-1| + 1 = 1. Area = 5 * 1 = 5
 		const want = 5
-		if got := aoc2025.MovieTheater(input); got != want {
+		if got := day9_movie_theater.MovieTheater(input); got != want {
 			t.Errorf("expected %d, got %d", want, got)
 		}
 	})
@@ -46,7 +46,7 @@ func TestMovieTheater(t *testing.T) {
 
 		// Width = |2-2| + 1 = 1, Height = |2-6| + 1 = 5. Area = 1 * 5 = 5
 		const want = 5
-		if got := aoc2025.MovieTheater(input); got != want {
+		if got := day9_movie_theater.MovieTheater(input); got != want {
 			t.Errorf("expected %d, got %d", want, got)
 		}
 	})
@@ -58,7 +58,7 @@ func TestMovieTheater(t *testing.T) {
 
 		// Need two points to form a rectangle, so max area should be 0
 		const want = 0
-		if got := aoc2025.MovieTheater(input); got != want {
+		if got := day9_movie_theater.MovieTheater(input); got != want {
 			t.Errorf("expected %d, got %d", want, got)
 		}
 	})
@@ -71,7 +71,7 @@ func TestMovieTheater(t *testing.T) {
 
 		// Width = 1001, Height = 1001. Area = 1001 * 1001 = 1002001
 		const want = 1002001
-		if got := aoc2025.MovieTheater(input); got != want {
+		if got := day9_movie_theater.MovieTheater(input); got != want {
 			t.Errorf("expected %d, got %d", want, got)
 		}
 	})
@@ -91,7 +91,7 @@ func TestMovieTheater2(t *testing.T) {
 		}
 
 		const want = 24
-		if got := aoc2025.MovieTheater2(input); got != want {
+		if got := day9_movie_theater.MovieTheater2(input); got != want {
 			t.Errorf("expected %d, got %d", want, got)
 		}
 	})
@@ -115,7 +115,7 @@ func TestMovieTheater2(t *testing.T) {
 		// (0,8) to (10,10) -> area 11 * 3 = 33
 		// (8,2) to (10,8) -> area 3 * 7 = 21
 		const want = 33
-		if got := aoc2025.MovieTheater2(input); got != want {
+		if got := day9_movie_theater.MovieTheater2(input); got != want {
 			t.Errorf("expected %d, got %d", want, got)
 		}
 	})

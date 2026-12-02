@@ -1,4 +1,4 @@
-package aoc2025
+package day6_trash_compactor
 
 import "strconv"
 

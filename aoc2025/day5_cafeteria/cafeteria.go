@@ -1,10 +1,12 @@
-package aoc2025
+package day5_cafeteria
 
 import (
 	"fmt"
 	"sort"
 	"strconv"
 	"strings"
+
+	"nguyenvanhuong.vn/adventofcode/aoc2025"
 )
 
 // CafeteriaInput parses the puzzle input into ranges and IDs.
@@ -12,7 +14,7 @@ import (
 //   - Lines before the blank: "low-high" inclusive ranges
 //   - Lines after the blank: individual ingredient IDs
 func CafeteriaInput(filename string) ([][2]int, []int) {
-	lines := ReadLines(filename)
+	lines := aoc2025.ReadLines(filename)
 
 	var ranges [][2]int
 	var ids []int

@@ -1,4 +1,4 @@
-package aoc2025
+package day3_lobby
 
 // no imports required; all file I/O has been moved to input.go
 

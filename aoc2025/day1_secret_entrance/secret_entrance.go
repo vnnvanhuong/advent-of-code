@@ -1,4 +1,4 @@
-package aoc2025
+package day1_secret_entrance
 
 import (
 	"math"

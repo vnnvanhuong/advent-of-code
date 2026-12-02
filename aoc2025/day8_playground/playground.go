@@ -1,4 +1,4 @@
-package aoc2025
+package day8_playground
 
 import (
 	"sort"

@@ -1,9 +1,9 @@
-package aoc2025_test
+package day7_laboratory_test
 
 import (
 	"testing"
 
-	"nguyenvanhuong.vn/adventofcode/aoc2025"
+	"nguyenvanhuong.vn/adventofcode/aoc2025/day7_laboratory"
 )
 
 func TestLaboratory(t *testing.T) {
@@ -28,7 +28,7 @@ func TestLaboratory(t *testing.T) {
 		}
 
 		const want = 21
-		if got := aoc2025.Laboratory(manifold); got != want {
+		if got := day7_laboratory.Laboratory(manifold); got != want {
 			t.Errorf("expected %d, got %d", want, got)
 		}
 	})
@@ -41,7 +41,7 @@ func TestLaboratory(t *testing.T) {
 		}
 
 		const want = 0
-		if got := aoc2025.Laboratory(manifold); got != want {
+		if got := day7_laboratory.Laboratory(manifold); got != want {
 			t.Errorf("expected %d, got %d", want, got)
 		}
 	})
@@ -54,7 +54,7 @@ func TestLaboratory(t *testing.T) {
 		}
 
 		const want = 1
-		if got := aoc2025.Laboratory(manifold); got != want {
+		if got := day7_laboratory.Laboratory(manifold); got != want {
 			t.Errorf("expected %d, got %d", want, got)
 		}
 	})
@@ -73,7 +73,7 @@ func TestLaboratory(t *testing.T) {
 		// The two inner beams overlap and hit the middle splitter on the last row.
 		// Total splitters hit: 1 + 2 + 1 = 4
 		const want = 4
-		if got := aoc2025.Laboratory(manifold); got != want {
+		if got := day7_laboratory.Laboratory(manifold); got != want {
 			t.Errorf("expected %d, got %d", want, got)
 		}
 	})
@@ -101,7 +101,7 @@ func TestLaboratory2(t *testing.T) {
 		}
 
 		const want = 40
-		if got := aoc2025.Laboratory2(manifold); got != want {
+		if got := day7_laboratory.Laboratory2(manifold); got != want {
 			t.Errorf("expected %d, got %d", want, got)
 		}
 	})
@@ -114,7 +114,7 @@ func TestLaboratory2(t *testing.T) {
 		}
 
 		const want = 1
-		if got := aoc2025.Laboratory2(manifold); got != want {
+		if got := day7_laboratory.Laboratory2(manifold); got != want {
 			t.Errorf("expected %d, got %d", want, got)
 		}
 	})
@@ -127,7 +127,7 @@ func TestLaboratory2(t *testing.T) {
 		}
 
 		const want = 2
-		if got := aoc2025.Laboratory2(manifold); got != want {
+		if got := day7_laboratory.Laboratory2(manifold); got != want {
 			t.Errorf("expected %d, got %d", want, got)
 		}
 	})
@@ -149,7 +149,7 @@ func TestLaboratory2(t *testing.T) {
 		//        The 1 path at (5,3) continues straight.
 		// Total paths exiting = 1 + 4 + 1 = 6
 		const want = 6
-		if got := aoc2025.Laboratory2(manifold); got != want {
+		if got := day7_laboratory.Laboratory2(manifold); got != want {
 			t.Errorf("expected %d, got %d", want, got)
 		}
 	})

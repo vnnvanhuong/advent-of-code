@@ -1,10 +1,10 @@
-package aoc2025_test
+package day10_factory_test
 
 import (
 	"strings"
 	"testing"
 
-	"nguyenvanhuong.vn/adventofcode/aoc2025"
+	"nguyenvanhuong.vn/adventofcode/aoc2025/day10_factory"
 )
 
 func TestFactoryPartOne(t *testing.T) {
@@ -39,7 +39,7 @@ func TestFactoryPartOne(t *testing.T) {
 
 	for _, tt := range tests {
 		t.Run(tt.name, func(t *testing.T) {
-			result := aoc2025.Factory(strings.Split(tt.input, "\n"))
+			result := day10_factory.Factory(strings.Split(tt.input, "\n"))
 			if result != tt.expected {
 				t.Errorf("Factory() = %v, want %v", result, tt.expected)
 			}
@@ -79,7 +79,7 @@ func TestFactoryPartTwo(t *testing.T) {
 
 	for _, tt := range tests {
 		t.Run(tt.name, func(t *testing.T) {
-			result := aoc2025.Factory2(strings.Split(tt.input, "\n"))
+			result := day10_factory.Factory2(strings.Split(tt.input, "\n"))
 			if result != tt.expected {
 				t.Errorf("Factory2() = %v, want %v", result, tt.expected)
 			}

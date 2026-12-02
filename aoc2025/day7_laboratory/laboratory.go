@@ -1,4 +1,4 @@
-package aoc2025
+package day7_laboratory
 
 // Laboratory calculates the total number of splitters hit by a tachyon beam.
 func Laboratory(manifold []string) int {
