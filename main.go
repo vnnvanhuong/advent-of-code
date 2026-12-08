@@ -15,11 +15,12 @@ import (
 	// "nguyenvanhuong.vn/adventofcode/aoc2025/day9_movie_theater"
 	// "nguyenvanhuong.vn/adventofcode/aoc2025/day10_factory"
 	// "nguyenvanhuong.vn/adventofcode/aoc2025/day11_reactor"
-	"nguyenvanhuong.vn/adventofcode/aoc2025/day12_christmas_tree_farm"
+	// "nguyenvanhuong.vn/adventofcode/aoc2025/day12_christmas_tree_farm"
+	"nguyenvanhuong.vn/adventofcode/aoc2026/day1_dusty_shed"
 )
 
 func main() {
-	fmt.Println("Hello, Advent of Code 2025!")
+	fmt.Println("Hello, Advent of Code 2026!")
 
 	// rotations := aoc2025.ReadLines("aoc2025/day1_secret_entrance/secret_entrance.txt")
 	// fmt.Println("Secret Entrance 1:", day1_secret_entrance.SecretEntrance1(rotations))
@@ -65,6 +66,9 @@ func main() {
 	// fmt.Println("Reactor 1:", day11_reactor.ReactorFromLines(reactorLines))
 	// fmt.Println("Reactor 2:", day11_reactor.Reactor2FromLines(reactorLines))
 
-	christmasLines := aoc2025.ReadLines("aoc2025/day12_christmas_tree_farm/christmas_tree_farm.txt")
-	fmt.Println("Christmas Tree Farm:", day12_christmas_tree_farm.ChristmasTreeFarmFromLines(christmasLines))
+	// christmasLines := aoc2025.ReadLines("aoc2025/day12_christmas_tree_farm/christmas_tree_farm.txt")
+	// fmt.Println("Christmas Tree Farm:", day12_christmas_tree_farm.ChristmasTreeFarmFromLines(christmasLines))
+
+	dustyShedLines := aoc2025.ReadLines("aoc2026/day1_dusty_shed/input.txt")
+	fmt.Println("Dusty Shed:", day1_dusty_shed.DustyShed(dustyShedLines))
 }
