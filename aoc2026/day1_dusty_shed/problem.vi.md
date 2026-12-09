@@ -46,6 +46,15 @@ Trong danh sách này, ba mã ID xuất hiện nhiều nhất là `76`, `57` và
 
 Hãy phân tích danh sách ID của bạn. Bạn thu được kết quả gì khi nhân ba mã ID xuất hiện nhiều nhất với nhau?
 
+--- Part Two ---
+Thật tuyệt! Các yêu tinh nhanh chóng tìm được tất cả *contraption*, *apparatus* và *gizmo* mà họ cần.
+
+Trong lúc những thứ đó đang được chất lên tàu, bạn đi giúp các yêu tinh tìm ba loại đồ vật còn lại mà họ cần: *thingamabob*, *thingamajig* và *screw*. Một yêu tinh mơ hồ nhớ rằng ông nội cô từng phàn nàn về việc mỗi lần cần một *thingamajig*, *thingamabob* hay *screw*, ông đều phải đi bộ xuyên qua cả nhà kho, vì lúc nào số thùng chứa loại đó cũng rất ít.
+
+Lần này, bạn cần xác định ba mã ID ít xuất hiện nhất trong danh sách. Trong danh sách ví dụ ở trên, ba mã ID ít xuất hiện nhất là `45`, `78` và `55`; nhân ba mã này với nhau được `193050`.
+
+Hãy phân tích lại danh sách ID của bạn. Bạn thu được kết quả gì khi nhân ba mã ID xuất hiện ít nhất với nhau?
+
 ---
 
 ## Chú thích văn hóa và từ khó
@@ -57,5 +66,6 @@ Hãy phân tích danh sách ID của bạn. Bạn thu được kết quả gì k
 - **Backup plan (kế hoạch dự phòng):** Cách nói quen thuộc trong công việc, nghĩa là phương án thay thế khi phương án chính không khả thi.
 - **Gizmo, contraption, apparatus:** Đều chỉ thiết bị hoặc đồ vật, nhưng sắc thái khác nhau. *Gizmo* là món đồ nhỏ, lạ mắt, tiện ích; *contraption* là cỗ máy kỳ quặc, chắp vá; *apparatus* là thiết bị chuyên dụng, nghiêm túc hơn. Mình giữ nguyên tiếng Anh vì đây là tên các món đồ bí ẩn trong câu chuyện.
 - **Crates, tanks, boxes, bins:** Lần lượt là thùng gỗ lớn, bình/bể chứa, hộp và thùng đựng.
+- **Thingamabob, thingamajig, screw:** Ba loại đồ vật còn lại, tên gọi chung chung kiểu *gizmo*. Mình giữ nguyên tiếng Anh vì đây là tên các món đồ trong câu chuyện.
 - **Puzzle input (dữ liệu đầu vào của câu đố):** Trong Advent of Code, mỗi người có bộ dữ liệu riêng để giải.
 - **Inventory management (quản lý kho hàng):** Quản lý và theo dõi tồn kho.

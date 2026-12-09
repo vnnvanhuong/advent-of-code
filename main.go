@@ -70,5 +70,6 @@ func main() {
 	// fmt.Println("Christmas Tree Farm:", day12_christmas_tree_farm.ChristmasTreeFarmFromLines(christmasLines))
 
 	dustyShedLines := aoc2025.ReadLines("aoc2026/day1_dusty_shed/input.txt")
-	fmt.Println("Dusty Shed:", day1_dusty_shed.DustyShed(dustyShedLines))
+	fmt.Println("Dusty Shed 1:", day1_dusty_shed.DustyShed1(dustyShedLines))
+	fmt.Println("Dusty Shed 2:", day1_dusty_shed.DustyShed2(dustyShedLines))
 }
